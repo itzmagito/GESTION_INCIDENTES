@@ -1,0 +1,9 @@
+body{ font-family: Arial, sans-serif; background:#f6f8fa; color:#111 }
+.container{ max-width:1000px; margin:24px auto; padding:16px; background:#fff; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.ticket-form{ margin-bottom:20px }
+.ticket-form textarea{ width:100%; padding:8px; font-size:14px }
+.ticket-form .actions{ margin-top:8px }
+.ticket-form button{ padding:8px 12px; background:#0b64d6; color:#fff; border:none; border-radius:4px }
+.ticket-table{ width:100%; border-collapse:collapse; margin-top:12px }
+.ticket-table th, .ticket-table td{ padding:8px; border:1px solid #e6e6e6; text-align:left }
+.error{ color:#b00020 }
